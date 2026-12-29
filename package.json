@@ -1,0 +1,26 @@
+{
+  "name": "tern",
+  "version": "1.0.0",
+  "description": "A lightweight, local alternative to Postman",
+  "license": "MIT",
+  "private": true,
+  "keywords": [
+    "api-client",
+    "http",
+    "postman-alternative",
+    "curl",
+    "local"
+  ],
+  "type": "module",
+  "bin": {
+    "tern": "tern.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node tern.js",
+    "test": "node --test",
+    "build": "node scripts/build.mjs"
+  }
+}
